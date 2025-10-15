@@ -1,0 +1,1 @@
+-- SQL script for Day6 Insert Update Delete

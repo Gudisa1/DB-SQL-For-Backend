@@ -1,0 +1,1 @@
+-- SQL script for Day13 Indexes Optimization

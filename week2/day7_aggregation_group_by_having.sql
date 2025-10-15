@@ -1,0 +1,1 @@
+-- SQL script for Day7 Aggregation Group By Having

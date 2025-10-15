@@ -1,0 +1,1 @@
+-- SQL script for Day11 Normalization
