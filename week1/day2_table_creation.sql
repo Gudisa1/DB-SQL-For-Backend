@@ -1,0 +1,1 @@
+-- SQL script for Day2 Table Creation

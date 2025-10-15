@@ -1,0 +1,1 @@
+-- SQL script for Day3 Basic Select
